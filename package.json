@@ -1,0 +1,31 @@
+{
+  "name": "pixel-canvas",
+  "version": "1.0.0",
+  "description": "A real-time collaborative pixel art website. Draw together on a shared canvas, save art to a gallery, and try a new daily theme.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asiaidre30/pixel-canvas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/asiaidre30/pixel-canvas/issues"
+  },
+  "homepage": "https://github.com/asiaidre30/pixel-canvas#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^13.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "socket.io": "^4.8.4"
+  }
+}

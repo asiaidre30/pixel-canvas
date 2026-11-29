@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Pixel Canvas</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="auth-page">
+    <nav class="main-nav">
+      <a class="brand" href="/" aria-label="Pixel Canvas home"><span class="brand-mark" aria-hidden="true"></span><span>Pixel Canvas</span></a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/canvas">Draw</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/#about">About</a>
+        <a class="nav-auth" href="/login" id="authLink">Login</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNavigation" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links-mobile" id="primaryNavigation">
+        <a href="/">Home</a><a href="/canvas">Draw</a><a href="/gallery">Gallery</a><a href="/#about">About</a><a href="/login" id="mobileAuthLink">Login / Sign up</a>
+      </div>
+      <div class="online-pill"><span class="online-dot"></span><span id="onlineCount">Online: 0</span></div>
+    </nav>
+
+    <main class="page-shell narrow">
+      <section class="auth-intro">
+        <p class="eyebrow">Join the canvas</p>
+        <h1>Create with everyone.</h1>
+        <p>Save your artwork, collect likes, and take part in the shared community canvas.</p>
+      </section>
+      <section class="card auth-card">
+        <div class="auth-tabs" role="tablist" aria-label="Account options">
+          <button class="auth-tab active" id="loginTab" type="button" role="tab" aria-selected="true" aria-controls="loginPanel">Log in</button>
+          <button class="auth-tab" id="signupTab" type="button" role="tab" aria-selected="false" aria-controls="signupPanel">Create account</button>
+        </div>
+        <div class="auth-card-heading">
+          <h2 id="authHeading">Welcome back</h2>
+          <p id="authDescription">Log in to continue creating.</p>
+        </div>
+        <form id="loginForm" class="auth-form" role="tabpanel" aria-labelledby="loginTab">
+          <label for="loginUsername">Username</label>
+          <input id="loginUsername" name="username" type="text" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_-]{3,20}" autocomplete="username" />
+          <label for="loginPassword">Password</label>
+          <div class="password-field">
+            <input id="loginPassword" name="password" type="password" required maxlength="72" autocomplete="current-password" />
+            <button type="button" class="password-toggle" data-password-toggle="loginPassword" aria-label="Show password">Show</button>
+          </div>
+          <button class="primary-button" type="submit">Log in</button>
+          <p id="loginMessage" class="status-message" role="status" aria-live="polite"></p>
+        </form>
+        <form id="signupForm" class="auth-form" role="tabpanel" aria-labelledby="signupTab" hidden>
+          <label for="signupUsername">Choose a username</label>
+          <input id="signupUsername" name="username" type="text" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_-]{3,20}" autocomplete="username" aria-describedby="usernameHint" />
+          <span class="field-hint" id="usernameHint">3–20 letters, numbers, underscores, or dashes.</span>
+          <label for="signupPassword">Create a password</label>
+          <div class="password-field">
+            <input id="signupPassword" name="password" type="password" required minlength="8" maxlength="72" autocomplete="new-password" aria-describedby="passwordHint" />
+            <button type="button" class="password-toggle" data-password-toggle="signupPassword" aria-label="Show password">Show</button>
+          </div>
+          <span class="field-hint" id="passwordHint">Use at least 8 characters.</span>
+          <button class="primary-button" type="submit">Create account</button>
+          <p id="signupMessage" class="status-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

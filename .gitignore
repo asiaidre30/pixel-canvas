@@ -41,6 +41,11 @@ build/Release
 node_modules/
 jspm_packages/
 
+# Local application database
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 

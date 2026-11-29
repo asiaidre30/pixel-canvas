@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Draw | Pixel Canvas</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="canvas-page">
+    <nav class="main-nav">
+      <a class="brand" href="/" aria-label="Pixel Canvas home"><span class="brand-mark" aria-hidden="true"></span><span>Pixel Canvas</span></a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/canvas">Draw</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/#about">About</a>
+        <a class="nav-auth" href="/login" id="authLink">Login</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNavigation" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links-mobile" id="primaryNavigation">
+        <a href="/">Home</a><a href="/canvas">Draw</a><a href="/gallery">Gallery</a><a href="/#about">About</a><a href="/login" id="mobileAuthLink">Login / Sign up</a>
+      </div>
+      <div class="online-pill"><span class="online-dot"></span><span id="onlineCount">Online: 0</span></div>
+    </nav>
+
+    <main class="page-shell canvas-shell">
+      <section class="card drawing-panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Shared drawing board</p>
+            <h1>Canvas</h1>
+          </div>
+          <div class="canvas-tools">
+            <button id="eraserButton" class="tool-button" type="button" title="Erase pixels">Eraser</button>
+            <button id="clearBoardButton" class="tool-button danger-text" type="button">Clear board</button>
+          </div>
+        </div>
+
+        <div class="palette-panel" id="palette" aria-label="Color palette"></div>
+        <canvas id="pixelCanvas" width="640" height="640" aria-label="Shared pixel art board"></canvas>
+      </section>
+
+      <section class="card save-panel">
+        <h2>Save your art</h2>
+        <label class="field-label" for="artTitle">Piece title</label>
+        <input id="artTitle" type="text" maxlength="80" placeholder="My masterpiece" />
+        <div class="theme-row">
+          <span>Today's theme:</span>
+          <strong id="themeLabel">Loading...</strong>
+        </div>
+        <button id="saveArtButton" class="primary-button" type="button">Save to gallery</button>
+        <p id="saveStatus" class="status-message"></p>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/app.js"></script>
+    <script src="/js/canvas.js"></script>
+  </body>
+</html>

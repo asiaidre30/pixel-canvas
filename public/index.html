@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Canvas</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="home-page">
+    <nav class="main-nav">
+      <a class="brand" href="/" aria-label="Pixel Canvas home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Pixel Canvas</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/canvas">Draw</a>
+        <a href="/gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a class="nav-auth" href="/login" id="authLink">Login</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNavigation" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links-mobile" id="primaryNavigation">
+        <a href="/">Home</a><a href="/canvas">Draw</a><a href="/gallery">Gallery</a><a href="#about">About</a><a href="/login" id="mobileAuthLink">Login / Sign up</a>
+      </div>
+      <div class="online-pill"><span class="online-dot"></span><span id="onlineCount">Online: 0</span></div>
+    </nav>
+
+    <main class="page-shell home-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Today's creative prompt</p>
+          <h1 id="themeText">Loading theme...</h1>
+          <p class="hero-subtitle">Create together, one pixel at a time.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="/canvas">Start drawing <span aria-hidden="true">→</span></a>
+            <a class="secondary-button" href="/gallery">Explore gallery</a>
+          </div>
+        </div>
+        <div class="hero-preview" aria-label="Pixel artwork preview">
+          <div class="preview-sky"></div>
+          <div class="preview-sun"></div>
+          <div class="preview-cloud preview-cloud-one"></div>
+          <div class="preview-cloud preview-cloud-two"></div>
+          <div class="preview-hill preview-hill-one"></div>
+          <div class="preview-hill preview-hill-two"></div>
+        </div>
+      </section>
+      <section class="about-section" id="about">
+        <div class="about-heading">
+          <p class="eyebrow">A little about us</p>
+          <h2>Art is better when it’s shared.</h2>
+          <p>Pixel Canvas is a friendly place to make tiny art together. Pick a color, add a few pixels, and watch the shared canvas come to life with other people.</p>
+        </div>
+        <div class="about-features">
+          <article class="about-feature">
+            <span class="feature-number">01</span>
+            <h3>Draw together</h3>
+            <p>Every stroke appears live for everyone on the canvas.</p>
+          </article>
+          <article class="about-feature">
+            <span class="feature-number">02</span>
+            <h3>Keep your favorites</h3>
+            <p>Save a finished piece and share it with the community gallery.</p>
+          </article>
+          <article class="about-feature">
+            <span class="feature-number">03</span>
+            <h3>Find a spark</h3>
+            <p>A daily theme gives you a new little idea to make your own.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>
